@@ -1,6 +1,6 @@
 # AI Webapp Starter AWS
 
-**AI 特化 Web サービスを最速で立ち上げるための、本格スターターリポジトリ。**
+[English](README-en.md) | 日本語**AI 特化 Web サービスを最速で立ち上げるための、本格スターターリポジトリ。**
 
 Claude Code のエージェント・スキル定義を内蔵し、TDD × Docker × AWS の開発フローがすぐに動き出します。
 
